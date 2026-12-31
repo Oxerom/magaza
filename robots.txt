@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://oxerom.com.tr/u/sitemap.xml
+Sitemap: https://oxerom.com.tr/sitemap-sayfalar.xml
